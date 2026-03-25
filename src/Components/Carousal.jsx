@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
-import image1 from "../Assets/image1.webp";
-import image2 from "../Assets/image2.webp";
-import image3 from "../Assets/image3.webp";
+import image1 from "../assets/image1.webp";
+import image2 from "../assets/image2.webp";
+import image3 from "../assets/image3.webp";
 import ChevronLeft from "../Icons/CheveronLeft";
 import ChevronRight from "../Icons/CheveronRight";
 import { useNavigate } from "react-router-dom";
