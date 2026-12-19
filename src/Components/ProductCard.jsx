@@ -14,7 +14,7 @@ const ProductCard = ({ data }) => {
   const light =
     "w-[20rem] h-[40vh] bg-gray-100 relative rounded-xl flex  items-center flex-col justify-start  overflow-hidden p-2";
   const dark =
-    "w-[20rem] h-[40vh] bg-gray-400 relative rounded-xl flex  items-center flex-col justify-start  overflow-hidden p-2";
+    "w-[20rem] h-[] bg-gray-400 relative rounded-xl flex  items-center flex-col justify-start  overflow-hidden p-2";
   return (
     <Link to={`/products/${id}`} className={theme == "light" ? light : dark}>
       <div
